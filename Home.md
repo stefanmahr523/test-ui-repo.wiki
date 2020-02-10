@@ -4,7 +4,7 @@ Connect Repo to existing Project
 
 > Create Repo dev-repo in github
 > Create local project
-> Share project 'create .git' in parent of existing project
+> Share project 'use or create .git in parent of existing project' (eg. /project-dir/)
 
 hint: .git may not be inside eclipse project dir 
 
